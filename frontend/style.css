@@ -1,0 +1,103 @@
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 50px;
+    animation: fadeIn 1s ease;
+}
+
+.container {
+    width: 500px;
+    text-align: center;
+}
+
+.title {
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #ddd;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.file-input, .text-input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 20px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.btn {
+    border: none;
+    border-radius: 30px;
+    padding: 12px 22px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.upload-btn {
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+    color: white;
+}
+
+.upload-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(67,206,162,0.4);
+}
+
+.ask-btn {
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    color: white;
+    font-weight: bold;
+}
+
+.ask-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(221,36,118,0.4);
+}
+
+#answerBox {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f5f7ff;
+    border-left: 4px solid #667eea;
+    border-radius: 8px;
+    font-size: 14px;
+    text-align: left;
+    animation: fadeIn 0.5s ease;
+}
+
+.hidden { display: none; }
+
+#loading {
+    color: #007bff;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
